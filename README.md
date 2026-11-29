@@ -33,3 +33,4 @@ streamlit run app.py
 - Ortiz Rodriguez Adrian Martin Manuel *(trabajo individual — Equipo 14)*: diseño PEAS, base SQLite y Data Wrangling (`data_db.py`), agentes Bloque 1 (`agentes_b1.py`), modelos PLN Bloque 2 (`modelos_b2.py`), simulador (`simulador.py`), interfaz Streamlit (`app.py`) y despliegue en Streamlit Community Cloud. 
 
 Commits: 
+https://github.com/shirokami32/AI-2026-2-Equipo14-triaje-ti/commits/main/
